@@ -116,3 +116,12 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;pa
   footer.site .cols{grid-template-columns:1fr}
   .quick{overflow-x:auto}
 }
+
+/* article & card images */
+.hero-img{margin:26px 0 8px}
+.hero-img img,.item-img img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-img figcaption,.item-img figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;text-align:center}
+.item-img{margin:18px 0 6px}
+.card .banner{position:relative;padding:0;overflow:hidden;height:190px}
+.card .banner img{width:100%;height:100%;object-fit:cover;display:block}
+.card .banner .tag{position:absolute;left:16px;bottom:14px}
